@@ -32,6 +32,6 @@
         <file type="plugin" group="system" id="quantummenus">plg_quantummenus</file>
     </files>
     <updateservers>
-        <server type="extension" priority="1" name="Quantum Manager package">https://hika.su/update/free/pkg_quantummanager.xml</server>
+        <server type="extension" priority="1" name="Quantum Manager package">https://sovmart.ru/updates/dc/2a/dc2a395b-d586-5ccb-a656-67b916cad284/joomla-extension/extension.xml</server>
     </updateservers>
 </extension>
